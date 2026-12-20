@@ -55,4 +55,8 @@ mariao/
 - 添加不同类型的敌人
 - 实现更复杂的游戏机制（生命系统、关卡切换等）
 - 添加动画和视觉效果
-- 实现存档功能 
+- 实现存档功能
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
